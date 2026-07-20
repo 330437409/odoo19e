@@ -1,0 +1,28 @@
+# Odoo
+*.pyc
+__pycache__/
+*.pyo
+*.egg-info/
+dist/
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo
+
+# Env
+venv/
+env/
+.env
+
+# Logs
+*.log
+
+# OS
+.DS_Store
+Thumbs.db
+Desktop.ini
+
+# Project specific
+backup/

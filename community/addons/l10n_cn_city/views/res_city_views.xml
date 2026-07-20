@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+    <record id="address_street_extended_city_form_l10n_cn" model="ir.ui.view">
+        <field name="name">l10n_cn.partner.form.city</field>
+        <field name="model">res.partner</field>
+        <field name="inherit_id" ref="base_address_extended.address_street_extended_city_form"/>
+        <field name="arch" type="xml">
+            <field name="city_id" position="attributes">
+                <attribute name="domain">[('country_id', '=', country_id), ('state_id', '=', state_id)]</attribute>
+            </field>
+            <field name="state_id" position="after">
+                <field name="district_id" placeholder="区县"
+                       domain="[('city_id', '=', city_id)]"
+                       options="{'no_create': True, 'no_open': True}"/>
+            </field>
+        </field>
+    </record>
+
+    <record id="address_street_extended_form_l10n_cn" model="ir.ui.view">
+        <field name="name">l10n_cn.partner.form.address.extended</field>
+        <field name="model">res.partner</field>
+        <field name="inherit_id" ref="base_address_extended.address_street_extended_form"/>
+        <field name="arch" type="xml">
+            <field name="city_id" position="attributes">
+                <attribute name="domain">[('country_id', '=', country_id), ('state_id', '=', state_id)]</attribute>
+            </field>
+            <field name="state_id" position="after">
+                <field name="district_id" placeholder="区县"
+                       domain="[('city_id', '=', city_id)]"
+                       class="o_address_state"
+                       options="{'no_create': True, 'no_open': True}"/>
+            </field>
+        </field>
+    </record>
+</odoo>

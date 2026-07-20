@@ -1,0 +1,42 @@
+# 默认中文增值税发票模板
+invoice_number:
+  keywords: ['发票号码', '发票代码']
+  position: top_left
+  regex: '(\d{8,12})'
+
+date:
+  keywords: ['开票日期', '日期']
+  position: top_left
+  regex: '(\d{4}[-年]\d{1,2}[-月]\d{1,2}[日]?)'
+
+supplier:
+  keywords: ['名称', '单位名称', '销售方']
+  position: top_left
+
+taxpayer_id:
+  keywords: ['纳税人识别号', '统一社会信用代码', '税号', '信用代码']
+  position: top_left
+  regex: '([\dA-Z]{15,18})'
+
+total_amount:
+  keywords: ['价税合计', '合计', '总计', '总额']
+  position: bottom_right
+  regex: '[￥¥]?(\d+,?\d*\.?\d{2})'
+
+subtotal:
+  keywords: ['金额', '小计']
+  position: middle
+  regex: '[￥¥]?(\d+,?\d*\.?\d{2})'
+
+tax_amount:
+  keywords: ['税额']
+  position: bottom_right
+  regex: '[￥¥]?(\d+,?\d*\.?\d{2})'
+
+supplier_address:
+  keywords: ['地址', '场所']
+  position: top_left
+
+bank_info:
+  keywords: ['开户行', '银行', '账号']
+  position: bottom_left

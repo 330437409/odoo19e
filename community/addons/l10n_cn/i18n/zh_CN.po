@@ -1,0 +1,378 @@
+# Translation of Odoo Server.
+# This file contains the translation of the following modules:
+# 	* l10n_cn
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: Odoo Server 19.0+e\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-07-12 05:47+0000\n"
+"PO-Revision-Date: 2026-07-12 05:47+0000\n"
+"Last-Translator: \n"
+"Language-Team: \n"
+"Language: zh_CN\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: \n"
+"Plural-Forms: \n"
+
+#. module: l10n_cn
+#: model:ir.actions.report,print_report_name:l10n_cn.account_voucher_cn
+msgid "'Voucher_%s' % (object.name)"
+msgstr "'凭证_%s' % (object.name)"
+
+#. module: l10n_cn
+#: model:account.account.tag,name:l10n_cn.tag_cn11_dept
+msgid "11%离境退税"
+msgstr "11%离境退税"
+
+#. module: l10n_cn
+#. odoo-python
+#: code:addons/l10n_cn/models/template_cn_standard.py:0
+msgid "2025中国企业会计科目表-odoo19"
+msgstr "2025中国企业会计科目表-odoo19"
+
+#. module: l10n_cn
+#: model:account.account.tag,name:l10n_cn.tag_cn08_dept
+msgid "8%离境退税"
+msgstr "8%离境退税"
+
+#. module: l10n_cn
+#: model:account.account.tag,name:l10n_cn.tag_cn09_ex
+msgid "9%出口退税"
+msgstr "9%出口退税"
+
+#. module: l10n_cn
+#: model_terms:ir.ui.view,arch_db:l10n_cn.report_voucher_document
+msgid "<span>Account</span>"
+msgstr "<span>会计科目</span>"
+
+#. module: l10n_cn
+#: model_terms:ir.ui.view,arch_db:l10n_cn.report_voucher_document
+msgid "<span>Accounting Voucher</span>"
+msgstr "<span>记账凭证</span>"
+
+#. module: l10n_cn
+#: model_terms:ir.ui.view,arch_db:l10n_cn.report_voucher_document
+msgid "<span>Balance</span>"
+msgstr "<span>余额</span>"
+
+#. module: l10n_cn
+#: model_terms:ir.ui.view,arch_db:l10n_cn.report_voucher_document
+msgid "<span>Credit</span>"
+msgstr "<span>贷方</span>"
+
+#. module: l10n_cn
+#: model_terms:ir.ui.view,arch_db:l10n_cn.report_voucher_document
+msgid "<span>Debit</span>"
+msgstr "<span>借方</span>"
+
+#. module: l10n_cn
+#: model_terms:ir.ui.view,arch_db:l10n_cn.report_voucher_document
+msgid "<span>Total:</span>"
+msgstr "<span>合计：</span>"
+
+#. module: l10n_cn
+#: model_terms:ir.ui.view,arch_db:l10n_cn.report_voucher_document
+msgid "<strong>Date:</strong>"
+msgstr "<strong>日期：</strong>"
+
+#. module: l10n_cn
+#: model_terms:ir.ui.view,arch_db:l10n_cn.report_voucher_document
+msgid "<strong>Number of attachments:</strong>"
+msgstr "<strong>附件数：</strong>"
+
+#. module: l10n_cn
+#: model_terms:ir.ui.view,arch_db:l10n_cn.report_voucher_document
+msgid "<strong>Poster:</strong>"
+msgstr "<strong>制单人：</strong>"
+
+#. module: l10n_cn
+#: model_terms:ir.ui.view,arch_db:l10n_cn.report_voucher_document
+msgid "<strong>Reference:</strong>"
+msgstr "<strong>编号：</strong>"
+
+#. module: l10n_cn
+#: model_terms:ir.ui.view,arch_db:l10n_cn.report_voucher_document
+msgid "<strong>Salesperson:</strong>"
+msgstr "<strong>销售员：</strong>"
+
+#. module: l10n_cn
+#: model_terms:ir.ui.view,arch_db:l10n_cn.report_voucher_document
+msgid "<strong>Validator:</strong>"
+msgstr "<strong>审核人：</strong>"
+
+#. module: l10n_cn
+#: model:ir.model,name:l10n_cn.model_account_account
+msgid "Account"
+msgstr "会计科目"
+
+#. module: l10n_cn
+#: model:ir.model,name:l10n_cn.model_account_chart_template
+msgid "Account Chart Template"
+msgstr "会计科目表模板"
+
+#. module: l10n_cn
+#. odoo-python
+#: code:addons/l10n_cn/models/template_cn_large_bis.py:0
+msgid "Accounting Standards for Business Enterprises"
+msgstr "企业会计准则"
+
+#. module: l10n_cn
+#. odoo-python
+#: code:addons/l10n_cn/models/template_cn.py:0
+msgid "Accounting Standards for Small Business Enterprises"
+msgstr "小企业会计准则"
+
+#. module: l10n_cn
+#: model:ir.model.fields,field_description:l10n_cn.field_account_tax_group__active
+msgid "Active"
+msgstr "启用"
+
+#. module: l10n_cn
+#: model:ir.model.fields,field_description:l10n_cn.field_res_partner__url_image
+#: model:ir.model.fields,field_description:l10n_cn.field_res_users__url_image
+msgid "Avatar URL"
+msgstr "头像URL"
+
+#. module: l10n_cn
+#. odoo-python
+#: code:addons/l10n_cn/models/template_cn_small.py:0
+#: code:addons/l10n_cn/models/template_cn_standard.py:0
+msgid "Bank"
+msgstr "银行存款"
+
+#. module: l10n_cn
+#: model:ir.model.fields,field_description:l10n_cn.field_res_partner__birthday
+#: model:ir.model.fields,field_description:l10n_cn.field_res_users__birthday
+msgid "Birthday"
+msgstr "生日"
+
+#. module: l10n_cn
+#. odoo-python
+#: code:addons/l10n_cn/models/template_cn_common.py:0
+msgid "Cash"
+msgstr "库存现金"
+
+#. module: l10n_cn
+#. odoo-python
+#: code:addons/l10n_cn/models/template_cn_small.py:0
+#: code:addons/l10n_cn/models/template_cn_standard.py:0
+msgid "Cash on Hand"
+msgstr "库存现金"
+
+#. module: l10n_cn
+#. odoo-python
+#: code:addons/l10n_cn/models/template_cn_common.py:0
+msgid "Common"
+msgstr "共用"
+
+#. module: l10n_cn
+#: model:ir.model,name:l10n_cn.model_res_company
+msgid "Companies"
+msgstr "公司"
+
+#. module: l10n_cn
+#: model:ir.model,name:l10n_cn.model_res_partner
+msgid "Contact"
+msgstr "联系人"
+
+#. module: l10n_cn
+#: model:ir.model,name:l10n_cn.model_res_currency
+msgid "Currency"
+msgstr "货币"
+
+#. module: l10n_cn
+#: model:ir.model.fields,help:l10n_cn.field_res_partner__short_name
+#: model:ir.model.fields,help:l10n_cn.field_res_users__short_name
+msgid "Customer/Supplier abbreviation"
+msgstr "客户/供应商简称"
+
+#. module: l10n_cn
+#: model:ir.model.fields,field_description:l10n_cn.field_account_account__display_name
+#: model:ir.model.fields,field_description:l10n_cn.field_account_chart_template__display_name
+#: model:ir.model.fields,field_description:l10n_cn.field_account_journal__display_name
+#: model:ir.model.fields,field_description:l10n_cn.field_account_move__display_name
+#: model:ir.model.fields,field_description:l10n_cn.field_account_tax_group__display_name
+#: model:ir.model.fields,field_description:l10n_cn.field_res_company__display_name
+#: model:ir.model.fields,field_description:l10n_cn.field_res_currency__display_name
+#: model:ir.model.fields,field_description:l10n_cn.field_res_lang__display_name
+#: model:ir.model.fields,field_description:l10n_cn.field_res_partner__display_name
+msgid "Display Name"
+msgstr "显示名称"
+
+#. module: l10n_cn
+#: model:ir.model.fields.selection,name:l10n_cn.selection__res_partner__sex__female
+msgid "Female"
+msgstr "女"
+
+#. module: l10n_cn
+#: model:ir.model.fields,field_description:l10n_cn.field_res_partner__sex
+#: model:ir.model.fields,field_description:l10n_cn.field_res_users__sex
+msgid "Gender"
+msgstr "性别"
+
+#. module: l10n_cn
+#: model:ir.model.fields,field_description:l10n_cn.field_account_account__id
+#: model:ir.model.fields,field_description:l10n_cn.field_account_chart_template__id
+#: model:ir.model.fields,field_description:l10n_cn.field_account_journal__id
+#: model:ir.model.fields,field_description:l10n_cn.field_account_move__id
+#: model:ir.model.fields,field_description:l10n_cn.field_account_tax_group__id
+#: model:ir.model.fields,field_description:l10n_cn.field_res_company__id
+#: model:ir.model.fields,field_description:l10n_cn.field_res_currency__id
+#: model:ir.model.fields,field_description:l10n_cn.field_res_lang__id
+#: model:ir.model.fields,field_description:l10n_cn.field_res_partner__id
+msgid "ID"
+msgstr "ID"
+
+#. module: l10n_cn
+#: model:ir.model,name:l10n_cn.model_account_journal
+msgid "Journal"
+msgstr "日记账"
+
+#. module: l10n_cn
+#: model:ir.model,name:l10n_cn.model_account_move
+msgid "Journal Entry"
+msgstr "凭证"
+
+#. module: l10n_cn
+#: model:ir.model,name:l10n_cn.model_res_lang
+msgid "Languages"
+msgstr "语言"
+
+#. module: l10n_cn
+#: model_terms:ir.ui.view,arch_db:l10n_cn.external_layout_boxed
+msgid "Logo"
+msgstr "徽标"
+
+#. module: l10n_cn
+#: model:ir.model.fields.selection,name:l10n_cn.selection__res_partner__sex__male
+msgid "Male"
+msgstr "男"
+
+#. module: l10n_cn
+#: model:ir.model.fields,field_description:l10n_cn.field_res_partner__nickname
+#: model:ir.model.fields,field_description:l10n_cn.field_res_users__nickname
+msgid "Nickname"
+msgstr "昵称"
+
+#. module: l10n_cn
+#: model:ir.model.fields,field_description:l10n_cn.field_res_partner__qq
+#: model:ir.model.fields,field_description:l10n_cn.field_res_users__qq
+msgid "QQ"
+msgstr "QQ"
+
+#. module: l10n_cn
+#: model:ir.model.fields,field_description:l10n_cn.field_res_lang__sequence
+msgid "Sequence"
+msgstr "序号"
+
+#. module: l10n_cn
+#: model:ir.model.fields,help:l10n_cn.field_account_tax_group__active
+msgid "Set active to false to hide the tax without removing it."
+msgstr "设为非激活可隐藏税项而不删除它。"
+
+#. module: l10n_cn
+#: model:ir.model.fields,field_description:l10n_cn.field_res_partner__short_name
+#: model:ir.model.fields,field_description:l10n_cn.field_res_users__short_name
+msgid "Short Name"
+msgstr "简称"
+
+#. module: l10n_cn
+#: model_terms:ir.ui.view,arch_db:l10n_cn.view_partner_form_l10n_cn
+msgid "Short name"
+msgstr "简称"
+
+#. module: l10n_cn
+#: model:ir.model,name:l10n_cn.model_account_tax_group
+msgid "Tax Group"
+msgstr "税组"
+
+#. module: l10n_cn
+#: model:ir.actions.report,name:l10n_cn.account_voucher_cn
+msgid "Voucher"
+msgstr "凭证"
+
+#. module: l10n_cn
+#: model:ir.model.fields,field_description:l10n_cn.field_res_partner__weixin
+#: model:ir.model.fields,field_description:l10n_cn.field_res_users__weixin
+msgid "WeChat"
+msgstr "微信"
+
+#. module: l10n_cn
+#: model:account.account.tag,name:l10n_cn.tag_cn0_p
+msgid "不计进项税"
+msgstr "不计进项税"
+
+#. module: l10n_cn
+#: model:account.account.tag,name:l10n_cn.tag_cn0_s
+msgid "不计销项税"
+msgstr "不计销项税"
+
+#. module: l10n_cn
+#: model:account.account.tag,name:l10n_cn.tag24
+msgid "保险专用"
+msgstr "保险专用"
+
+#. module: l10n_cn
+#: model:account.account.tag,name:l10n_cn.tag26
+msgid "农业专用"
+msgstr "农业专用"
+
+#. module: l10n_cn
+#: model:ir.model.fields,help:l10n_cn.field_res_partner__url_image
+#: model:ir.model.fields,help:l10n_cn.field_res_users__url_image
+msgid "头像URL"
+msgstr "头像URL"
+
+#. module: l10n_cn
+#. odoo-python
+#: code:addons/l10n_cn/models/template_cn_small.py:0
+msgid "小型微利企业会计科目表"
+msgstr "小型微利企业会计科目表"
+
+#. module: l10n_cn
+#: model:account.account.tag,name:l10n_cn.tag30
+msgid "建造承包商专用"
+msgstr "建造承包商专用"
+
+#. module: l10n_cn
+#: model:ir.model.fields,help:l10n_cn.field_res_partner__nickname
+#: model:ir.model.fields,help:l10n_cn.field_res_users__nickname
+msgid "昵称"
+msgstr "昵称"
+
+#. module: l10n_cn
+#: model:account.account.tag,name:l10n_cn.tag28
+msgid "石油天然气开采专用"
+msgstr "石油天然气开采专用"
+
+#. module: l10n_cn
+#: model:account.account.tag,name:l10n_cn.tag27
+msgid "租赁专用"
+msgstr "租赁专用"
+
+#. module: l10n_cn
+#: model:account.account.tag,name:l10n_cn.tag22
+msgid "证券专用"
+msgstr "证券专用"
+
+#. module: l10n_cn
+#: model:account.account.tag,name:l10n_cn.tag23
+msgid "金融共用"
+msgstr "金融共用"
+
+#. module: l10n_cn
+#: model:account.account.tag,name:l10n_cn.tag21
+msgid "银行专用"
+msgstr "银行专用"
+
+#. module: l10n_cn
+#: model:account.account.tag,name:l10n_cn.tag25
+msgid "银行和保险共用"
+msgstr "银行和保险共用"
+
+#. module: l10n_cn
+#: model:account.account.tag,name:l10n_cn.tag29
+msgid "银行和证券共用"
+msgstr "银行和证券共用"
